@@ -2239,10 +2239,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@fontsource/ibm-plex-sans@npm:4.5.1":
-  version: 4.5.1
-  resolution: "@fontsource/ibm-plex-sans@npm:4.5.1"
-  checksum: f0dcb8aafd3b171b294fdfbd7828505afa2f7698ecda4168c9019cc10a8bbe4ea425d37beaa038fd349190cd50ee089b7c7d49221e008c007d2f1a45a1c8eff9
+"@fontsource/ibm-plex-sans@npm:6.0.0":
+  version: 6.0.0
+  resolution: "@fontsource/ibm-plex-sans@npm:6.0.0"
+  checksum: beaab0c3d8404cab159462c07bc35b13b5581ee240fb43f688efe734a48026fbced64f4e93071b727b70a2910fc97f3720fb7a2e7f7db4c52c153a594f75629e
   languageName: node
   linkType: hard
 
@@ -13417,7 +13417,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "otticamolinari@workspace:."
   dependencies:
-    "@fontsource/ibm-plex-sans": 4.5.1
+    "@fontsource/ibm-plex-sans": 6.0.0
     "@mdx-js/mdx": 1.6.22
     "@mdx-js/react": 1.6.22
     "@netlify/plugin-gatsby": 1.0.3
